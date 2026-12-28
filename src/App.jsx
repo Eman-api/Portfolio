@@ -26,13 +26,13 @@ const PROFILE = {
   name: "Enmanuel Matos Reyes",
   title: "Mechatronics Engineer • Developer • Builder",
   blurb: "Inventive, purpose‑driven engineer blending mechanics, software, and AI to build useful systems.",
-  location: "Rochester, NY",
+  location: "Rockland County, NY",
   email: "enmanuel.m.r.1216@gmail.com",
   github: "https://github.com/Eman-api",
-  linkedin: "https://www.linkedin.com/in/enmanuel-matos",
+  linkedin: "https://www.linkedin.com/in/enmanuel-matos-reyes-6700062aa/",
   resumeUrl: "/Portfolio/resume.pdf",
   phone: "(646)-387-3270",
-  education: "Rochester Institute of Technology (RIT) - B.S. Mechatronics, May 2027 - GPA 3.07",
+  education: "Rochester Institute of Technology (RIT) - B.S. Mechatronics Engineering Technology, 2027 (coursework completed Dec 2026) - GPA 3.17",
 };
 
 const SKILLS = {
@@ -85,17 +85,24 @@ const SKILLS = {
 
 const PROJECTS = [
   {
+    title: "Armadillo — Motorized Wheelchair Canopy (Senior Design)",
+    description: "Team leader and sole electrical engineer on a 4-person capstone that built, delivered and installed a working deployable canopy for Mary Cariola Center (25 lb, $500 limits). Sized dual 12V 1000 N linear actuators (1.87× margin over the 535 N load), designed the ESP32 + dual BTS7960 H-bridge schematic with current sensing and rain/UV sensing, and wrote a state machine with overcurrent protection, a 10 s motion watchdog and manual override. Power budget projects 4.6–6.9 days per charge.",
+    stack: ["ESP32", "BTS7960", "Linear Actuators", "Power Budgeting", "ASA 3D Printing"],
+    github: null,
+    demo: null,
+  },
+  {
     title: "RocketPy Simulation & Launch Analysis Tool",
     description: "Python-based RocketPy simulation app for rocket trajectory and aerodynamic modeling. Automated input parameters and post-processing, cutting simulation setup time by 60%.",
     stack: ["Python", "MATLAB", "RocketPy", "OpenRocket"],
-    github: "https://github.com/Eman-api/rocketpy-simulation",
+    github: null,
     demo: null,
   },
   {
     title: "ABB Robot Pick-and-Place Automation",
     description: "Programmed ABB IRB robotic arm using RAPID language for automated pick-and-place operations. Optimized motion paths to reduce cycle time by 25%.",
     stack: ["ABB RAPID", "RobotStudio", "PLC", "Sensors"],
-    github: "https://github.com/Eman-api/abb-robot-automation",
+    github: null,
     demo: null,
     media: {
       video: "/Portfolio/ABB%20Robotics%20Projects/Procedure_Sequence_Matos.mp4",
@@ -108,14 +115,14 @@ const PROJECTS = [
     title: "Allen-Bradley PLC Control System",
     description: "Designed and programmed an Allen-Bradley PLC for fully automated multi-cylinder process using proximity sensors and solenoid valves with safety interlocks.",
     stack: ["RSLogix 5000", "Ladder Logic", "Automation Studio"],
-    github: "https://github.com/Eman-api/plc-control-system",
+    github: null,
     demo: null,
   },
   {
     title: "Pneumatic Logic Lab System",
     description: "Constructed AND/OR valve-controlled pneumatic circuits for dual-operator actuation. Optimized cylinder speed using flow regulators and quick exhaust valves.",
     stack: ["Automation Studio", "Pneumatics", "Control Logic"],
-    github: "https://github.com/Eman-api/pneumatic-logic",
+    github: null,
     demo: null,
   },
 ];
@@ -123,24 +130,26 @@ const PROJECTS = [
 const PROFESSIONAL_EXPERIENCE = [
   {
     org: "Dematic",
-    role: "Automation Engineering Intern",
+    role: "Electrical Controls Engineering Intern",
     time: "Jan 2026 — Aug 2026",
     location: "Rochester, NY",
     bullets: [
-      "Delivered multiple on-site system installations and customer code reviews, each closing at 100% customer satisfaction.",
-      "Architected a fully autonomous beverage-retrieval robot for Dematic's Rochester office, owning the system from concept through build and integration.",
-      "Served as a Studio 5000 resource for customer support, analyzing and documenting legacy control code to resolve issues and guide modernization.",
+      "Wrote and deployed safety and fault-tracking code monitoring 100+ VFDs at a customer site, exposing a module communication fault that the team then corrected.",
+      "Wired 2 VFDs, including an Allen-Bradley PowerFlex 755T, to the motors and control cabinet of a high-torque vertical lift; checked drive specs with the project engineer and helped install a 4,000 lb motor.",
+      "Traced 5–10-year-old controls code for a remote customer to isolate the source of T-car drift in a single lane, then presented corrective options to the customer.",
+      "Traveled with the field team to 3 customer sites, each visit closing with a 100% customer satisfaction review.",
     ],
-    stack: ["Studio 5000", "Allen-Bradley PLC", "Ladder Logic", "Autonomous Robotics", "System Commissioning"],
+    stack: ["Studio 5000", "Allen-Bradley PLC", "PowerFlex VFDs", "Ladder Logic", "System Commissioning"],
   },
   {
     org: "North River Shipyard",
-    role: "Boat/Ship Engineer & Mechanic Intern",
+    role: "Marine Mechanic (Co-op)",
     time: "Summer 2025",
+    location: "Rockland County, NY",
     bullets: [
-      "Assisted with diagnostics, repair, and maintenance of marine engines and hydraulic systems.",
-      "Performed hands-on troubleshooting and testing of propulsion systems and onboard electronics.",
-      "Collaborated with senior engineers on system calibration and testing for large vessels.",
+      "Removed the John Deere diesel engine and transmission from a customer vessel for its conversion to electric propulsion, disconnecting and hoisting each unit out separately.",
+      "Troubleshot a boom lift with no power at its platform or base controls alongside a senior engineer; traced the fault to an incorrectly sized retrofit fuse that had disrupted the E-stop circuit, and restored operation.",
+      "Pulled 2 marine engines with transmissions, plus propeller shafts, as part of the yard crew; inspected motors, transmissions and electronics and changed oil on yard machinery.",
     ],
   },
 ];
@@ -328,11 +337,11 @@ const About = () => (
     <Container className="py-16">
       <SectionTitle
         title="About"
-        subtitle={`Based in ${PROFILE.location}. Seeking full-time engineering roles starting May 2027.`}
+        subtitle={`Based in ${PROFILE.location}. Seeking full-time engineering roles starting spring 2027.`}
       />
       <div className="prose max-w-none text-gray-700 space-y-4">
         <p>
-          I'm {PROFILE.name}, a fifth‑year Mechatronics Engineering student at RIT with a passion
+          I'm {PROFILE.name}, a Mechatronics Engineering Technology student at RIT (coursework completed December 2026) with a passion
           for building systems that sit at the crossroads of hardware, software, and real-world impact.
           From programming robotic arms and PLC control systems to developing rocket flight simulation
           tools, I thrive on tackling problems that require thinking across disciplines.
@@ -349,7 +358,7 @@ const About = () => (
           that waste less, integrating controls for solar, wind, and energy storage systems, and engineering
           hardware built to last rather than to be replaced. A robust, green world isn't a trade-off against
           good engineering; it's what good engineering produces. I'm seeking full-time engineering roles
-          starting May 2027, on teams where I can grow alongside engineers who challenge the status quo.
+          starting spring 2027, on teams where I can grow alongside engineers who challenge the status quo.
         </p>
       </div>
     </Container>
@@ -381,14 +390,16 @@ const ProjectCard = ({ p }) => (
         ))}
       </div>
       <div className="mt-4 flex flex-wrap gap-3">
-        <a
-          href={p.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm underline hover:opacity-80 transition-opacity"
-        >
-          GitHub
-        </a>
+        {p.github && (
+          <a
+            href={p.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm underline hover:opacity-80 transition-opacity"
+          >
+            GitHub
+          </a>
+        )}
         {p.media?.report && (
           <a
             href={p.media.report}
